@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shadow Lamp Generator</title>
+  </head>
+  <body>
+    <aside class="sidebar">
+      <header>
+        <div class="header-row">
+          <h1 data-i18n="app.heading">Shadow Lamp</h1>
+          <label class="language">
+            <span class="visually-hidden" data-i18n="app.language">Language</span>
+            <select id="language" data-i18n-attr="title:app.language"></select>
+          </label>
+        </div>
+        <p class="subtitle" data-i18n="app.subtitle">Wall lamp whose walls cast your SVG as shadows on the wall around it.</p>
+      </header>
+
+      <section>
+        <h2 data-i18n="uploads.images">Images</h2>
+        <div class="upload" id="upload-shadow">
+          <div class="upload-head">
+            <span class="upload-title" data-i18n="uploads.shadowTitle">Shadow SVG</span>
+            <button type="button" class="link" data-action="default" data-i18n="uploads.default">Default</button>
+          </div>
+          <label class="upload-drop">
+            <img alt="Shadow SVG preview" data-i18n-attr="alt:uploads.shadowAlt" />
+            <input type="file" accept=".svg,image/svg+xml" />
+            <span class="upload-hint" data-i18n="uploads.shadowHint">Black = shadow, white = light. Lamp at the centre.</span>
+          </label>
+          <ul class="upload-errors"></ul>
+        </div>
+        <div class="upload" id="upload-background">
+          <div class="upload-head">
+            <span class="upload-title" data-i18n="uploads.backgroundTitle">Background relief SVG</span>
+            <span>
+              <button type="button" class="link" data-action="default" data-i18n="uploads.default">Default</button>
+              <button type="button" class="link" data-action="none" data-i18n="uploads.none">None</button>
+            </span>
+          </div>
+          <label class="upload-drop">
+            <img alt="Background SVG preview" data-i18n-attr="alt:uploads.backgroundAlt" />
+            <input type="file" accept=".svg,image/svg+xml" />
+            <span class="upload-hint" data-i18n="uploads.backgroundHint">Black = raised relief on the background face.</span>
+          </label>
+          <ul class="upload-errors"></ul>
+        </div>
+      </section>
+
+      <section>
+        <h2 data-i18n="settings.dimensions">Dimensions</h2>
+        <div id="params-basic" class="params"></div>
+        <details>
+          <summary data-i18n="settings.advanced">Advanced</summary>
+          <div id="params-advanced" class="params"></div>
+        </details>
+        <button type="button" class="link" id="reset-params" data-i18n="settings.reset">Reset to defaults</button>
+      </section>
+
+      <button type="button" class="primary" id="generate" data-i18n="actions.generate">Generate</button>
+      <ul id="messages" class="messages" aria-live="polite"></ul>
+      <div id="fit-warning" class="fit-warning" role="status" hidden>
+        <span id="fit-warning-text"></span>
+        <button type="button" class="link" id="fit-button" data-i18n="actions.makeItFit">Make it fit…</button>
+      </div>
+
+      <section>
+        <h2 data-i18n="actions.export">Export</h2>
+        <div class="export">
+          <button type="button" id="export-parts" disabled data-i18n="actions.exportParts">Parts (.zip of STL)</button>
+          <button type="button" id="export-fused" disabled data-i18n="actions.exportFused">One body (.stl)</button>
+        </div>
+      </section>
+    </aside>
+
+    <main class="stage">
+      <div class="toolbar">
+        <div class="tabs" role="tablist">
+          <button type="button" role="tab" class="tab active" data-view="3d" aria-selected="true" data-i18n="view.tab3d">3D model</button>
+          <button type="button" role="tab" class="tab" data-view="2d" aria-selected="false" data-i18n="view.tab2d">2D stencils</button>
+        </div>
+        <label class="toggle">
+          <input type="checkbox" id="light-toggle" />
+          <span class="toggle-track"><span class="toggle-thumb"></span></span>
+          <span data-i18n="view.light">Light &amp; shadows</span>
+        </label>
+      </div>
+      <div class="views">
+        <div id="view-3d" class="view active">
+          <div id="empty-state" class="empty-state" data-i18n="view.empty">Click Generate to build the 3D model.</div>
+        </div>
+        <div id="view-2d" class="view">
+          <figure>
+            <canvas id="target-canvas"></canvas>
+            <figcaption>
+              <span data-i18n="view.mountCaption">Shadow on the mount wall.</span> <span class="key plate" data-i18n="view.keyPlate">plate</span>
+              <span class="key ring" data-i18n="view.keyRing">area the walls can shade</span>
+            </figcaption>
+          </figure>
+          <figure>
+            <canvas id="stencil-canvas"></canvas>
+            <figcaption><span data-i18n="view.stencilCaption">Wall stencils after Generate.</span> <span class="key float" data-i18n="view.keyFloating">floating parts</span> <span class="key support" data-i18n="view.keySupports">supports</span></figcaption>
+          </figure>
+        </div>
+        <div id="busy" class="busy" hidden><div class="spinner"></div><span id="busy-text">Generating…</span></div>
+        <div id="stale" class="stale" hidden data-i18n="view.stale">Settings changed: click Generate to update.</div>
+      </div>
+    </main>
+    <dialog id="confirm-dialog" class="confirm-dialog"></dialog>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

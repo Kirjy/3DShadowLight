@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" width="1000" height="1000">
+  <rect width="1000" height="1000" fill="#fff"/>
+  <g fill="#000">
+    <circle cx="500" cy="500" r="470" fill="none" stroke="#000" stroke-width="22"/>
+    <circle cx="500" cy="500" r="405" fill="none" stroke="#000" stroke-width="8"/>
+    <ellipse cx="830.0" cy="500.0" rx="55" ry="20" transform="rotate(0.0 830.0 500.0)"/>
+    <ellipse cx="804.9" cy="626.3" rx="55" ry="20" transform="rotate(22.5 804.9 626.3)"/>
+    <ellipse cx="733.3" cy="733.3" rx="55" ry="20" transform="rotate(45.0 733.3 733.3)"/>
+    <ellipse cx="626.3" cy="804.9" rx="55" ry="20" transform="rotate(67.5 626.3 804.9)"/>
+    <ellipse cx="500.0" cy="830.0" rx="55" ry="20" transform="rotate(90.0 500.0 830.0)"/>
+    <ellipse cx="373.7" cy="804.9" rx="55" ry="20" transform="rotate(112.5 373.7 804.9)"/>
+    <ellipse cx="266.7" cy="733.3" rx="55" ry="20" transform="rotate(135.0 266.7 733.3)"/>
+    <ellipse cx="195.1" cy="626.3" rx="55" ry="20" transform="rotate(157.5 195.1 626.3)"/>
+    <ellipse cx="170.0" cy="500.0" rx="55" ry="20" transform="rotate(180.0 170.0 500.0)"/>
+    <ellipse cx="195.1" cy="373.7" rx="55" ry="20" transform="rotate(202.5 195.1 373.7)"/>
+    <ellipse cx="266.7" cy="266.7" rx="55" ry="20" transform="rotate(225.0 266.7 266.7)"/>
+    <ellipse cx="373.7" cy="195.1" rx="55" ry="20" transform="rotate(247.5 373.7 195.1)"/>
+    <ellipse cx="500.0" cy="170.0" rx="55" ry="20" transform="rotate(270.0 500.0 170.0)"/>
+    <ellipse cx="626.3" cy="195.1" rx="55" ry="20" transform="rotate(292.5 626.3 195.1)"/>
+    <ellipse cx="733.3" cy="266.7" rx="55" ry="20" transform="rotate(315.0 733.3 266.7)"/>
+    <ellipse cx="804.9" cy="373.7" rx="55" ry="20" transform="rotate(337.5 804.9 373.7)"/>
+    <circle cx="934.9" cy="542.8" r="9"/>
+    <circle cx="918.2" cy="626.9" r="9"/>
+    <circle cx="885.4" cy="706.0" r="9"/>
+    <circle cx="837.8" cy="777.2" r="9"/>
+    <circle cx="777.2" cy="837.8" r="9"/>
+    <circle cx="706.0" cy="885.4" r="9"/>
+    <circle cx="626.9" cy="918.2" r="9"/>
+    <circle cx="542.8" cy="934.9" r="9"/>
+    <circle cx="457.2" cy="934.9" r="9"/>
+    <circle cx="373.1" cy="918.2" r="9"/>
+    <circle cx="294.0" cy="885.4" r="9"/>
+    <circle cx="222.8" cy="837.8" r="9"/>
+    <circle cx="162.2" cy="777.2" r="9"/>
+    <circle cx="114.6" cy="706.0" r="9"/>
+    <circle cx="81.8" cy="626.9" r="9"/>
+    <circle cx="65.1" cy="542.8" r="9"/>
+    <circle cx="65.1" cy="457.2" r="9"/>
+    <circle cx="81.8" cy="373.1" r="9"/>
+    <circle cx="114.6" cy="294.0" r="9"/>
+    <circle cx="162.2" cy="222.8" r="9"/>
+    <circle cx="222.8" cy="162.2" r="9"/>
+    <circle cx="294.0" cy="114.6" r="9"/>
+    <circle cx="373.1" cy="81.8" r="9"/>
+    <circle cx="457.2" cy="65.1" r="9"/>
+    <circle cx="542.8" cy="65.1" r="9"/>
+    <circle cx="626.9" cy="81.8" r="9"/>
+    <circle cx="706.0" cy="114.6" r="9"/>
+    <circle cx="777.2" cy="162.2" r="9"/>
+    <circle cx="837.8" cy="222.8" r="9"/>
+    <circle cx="885.4" cy="294.0" r="9"/>
+    <circle cx="918.2" cy="373.1" r="9"/>
+    <circle cx="934.9" cy="457.2" r="9"/>
+    <circle cx="500" cy="500" r="230" fill="none" stroke="#000" stroke-width="14"/>
+    <line x1="620.0" y1="500.0" x2="715.0" y2="500.0" stroke="#000" stroke-width="12" stroke-linecap="round"/>
+    <line x1="584.9" y1="584.9" x2="652.0" y2="652.0" stroke="#000" stroke-width="12" stroke-linecap="round"/>
+    <line x1="500.0" y1="620.0" x2="500.0" y2="715.0" stroke="#000" stroke-width="12" stroke-linecap="round"/>
+    <line x1="415.1" y1="584.9" x2="348.0" y2="652.0" stroke="#000" stroke-width="12" stroke-linecap="round"/>
+    <line x1="380.0" y1="500.0" x2="285.0" y2="500.0" stroke="#000" stroke-width="12" stroke-linecap="round"/>
+    <line x1="415.1" y1="415.1" x2="348.0" y2="348.0" stroke="#000" stroke-width="12" stroke-linecap="round"/>
+    <line x1="500.0" y1="380.0" x2="500.0" y2="285.0" stroke="#000" stroke-width="12" stroke-linecap="round"/>
+    <line x1="584.9" y1="415.1" x2="652.0" y2="348.0" stroke="#000" stroke-width="12" stroke-linecap="round"/>
+  </g>
+</svg>
